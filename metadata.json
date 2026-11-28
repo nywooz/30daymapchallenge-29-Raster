@@ -1,0 +1,6 @@
+{
+  "name": "Global Wind & Ocean Raster Flow — #30DayMapChallenge Day 29",
+  "description": "Interactive global equirectangular raster velocity field and 60fps bilinear particle advection map for #30DayMapChallenge Day 29 (Raster).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
